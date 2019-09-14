@@ -7,7 +7,6 @@ Welcome to the wedict wiki!
     
 | 地址          | Description                             | 
 | :---        |    :----                                  |   
-| [Tousers](https://github.com/Shiqiu2019/wedict/wiki/)   | 使用本网站（shiqiu.pw)之前一定要看的，不是用户协议，是有时候网 
-                                                          站有问题，又懒得在网站上改，所以在首页加了个链接，连接到github上了|
+| [Tousers](https://github.com/Shiqiu2019/wedict/wiki/)   | 使用本网站（shiqiu.pw)之前一定要看的，不是用户协议，是有时候网站有问题，又懒得在网站上改，所以在首页加了个链接，连接到github上了|
 | [Todo List](https://github.com/Shiqiu2019/wedict/wiki/Todo-List)           | 以后要添加的功能                   | 
   
